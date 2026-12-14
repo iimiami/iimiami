@@ -58,7 +58,7 @@ FOOT = '''
       <ul>
         <li><a href="mailto:dev@ii.miami">dev@ii.miami</a></li>
         <li><a href="tel:+13059002100">+1 305-900-2100</a></li>
-        <li>550 Biltmore Way, Mezzanine Ste. 200<br>Coral Gables, FL 33134</li>
+        <li>5265 University Pkwy, Ste 101-412<br>University Park, FL 34201</li>
         <li style="margin-top:12px"><a href="https://www.linkedin.com/company/iimiami" rel="noopener">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@iimiami" rel="noopener">YouTube</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/ii.miami" rel="noopener">Facebook</a></li>
       </ul>
     </div>
@@ -150,7 +150,7 @@ home = '''
     <h2 class="lede reveal">Tell us what you're looking to <em>build, buy or back.</em></h2>
     <p class="sub reveal" style="color:#3a3e45">Investors, buyers, brokers and landowners: we answer our own phone.</p>
     <div class="btns reveal" style="justify-content:center"><a class="btn btn-dark" href="mailto:dev@ii.miami?subject=ii%20Miami%20inquiry">Email</a><a class="btn btn-dark" href="tel:+13059002100">Call +1 305-900-2100</a></div>
-    <div class="addr reveal" style="color:#5f646c">550 Biltmore Way, Mezzanine Ste. 200 · Coral Gables, FL 33134</div>
+    <div class="addr reveal" style="color:#5f646c">5265 University Pkwy, Ste 101-412 · University Park, FL 34201</div>
   </div>
 </section>
 '''
@@ -421,7 +421,7 @@ dev = f'''
     <div class="eyebrow reveal" style="display:inline-block">Limited partners</div>
     <h2 class="lede reveal">Deal-by-deal structures, sponsor <em>control.</em></h2>
     <p class="sub reveal">Each project is its own entity with its own capital. Partners receive a preferred return and share in the result; the sponsor manages. Everything related-party is disclosed up front.</p>
-    <div class="btns reveal" style="justify-content:center"><a class="btn btn-fill" href="limited-partners.html">How we partner</a><a class="btn btn-line" href="mailto:invest@ii.miami?subject=Limited%20partner%20interest">Email invest@ii.miami</a><a class="btn btn-line" href="tel:+13057031500">+1 305-703-1500</a></div>
+    <div class="btns reveal" style="justify-content:center"><a class="btn btn-fill" href="limited-partners.html">How we partner</a><a class="btn btn-line" href="mailto:invest@ii.miami?subject=Limited%20partner%20interest">Email invest@ii.miami</a><a class="btn btn-line" href="tel:+13059002100">+1 305-900-2100</a></div>
   </div>
 </section>
 '''
@@ -501,7 +501,7 @@ landp = """
     <div class="eyebrow reveal" style="display:inline-block">Our promise</div>
     <h2 class="lede reveal">If we can't help, we'll tell you within <em>24 hours.</em></h2>
     <p class="sub reveal">Led by a licensed Florida real estate broker since 1988, developing our own projects since 2004.</p>
-    <div class="btns reveal" style="justify-content:center"><a class="btn btn-fill" href=\"""" + LAND_MAIL + """\">Email dev@ii.miami</a><a class="btn btn-line" href="tel:+13057031500">Call +1 305-703-1500</a></div>
+    <div class="btns reveal" style="justify-content:center"><a class="btn btn-fill" href=\"""" + LAND_MAIL + """\">Email dev@ii.miami</a><a class="btn btn-line" href="tel:+13059002100">Call +1 305-900-2100</a></div>
     <p class="sub reveal" style="font-size:12px;opacity:.7;margin-top:28px">Every structure is reviewed by your own attorney before anything is signed. This page describes ways landowners and churches can work with a developer. It is not an offer to sell or buy any investment.</p>
   </div>
 </section>
@@ -516,7 +516,7 @@ jc = '''
     <div class="eyebrow">Certified Florida Building Contractor · CBC #1266533</div>
     <h1>J &amp; C Premier <em>Builders</em></h1>
     <p>A partnership of experienced residential and commercial developers, serving Florida for over 30 years. Currently building in Miami, Sarasota, Siesta Key and Longboat Key.</p>
-    <div class="btns"><a class="btn btn-fill" href="mailto:info@jcpremierbuilders.com?subject=JC%20Premier&body=Please%20send%20me%20more%20info%20on%20JC%20Premier%20Builders.">Email</a><a class="btn btn-line" href="tel:+13057031500">Call +1 305-703-1500</a></div>
+    <div class="btns"><a class="btn btn-fill" href="mailto:info@jcpremierbuilders.com?subject=JC%20Premier&body=Please%20send%20me%20more%20info%20on%20JC%20Premier%20Builders.">Email</a><a class="btn btn-line" href="tel:+18138190000">Call +1 813-819-0000</a></div>
   </div>
 </section>
 
@@ -554,8 +554,8 @@ jc = '''
   <div class="wrap">
     <div class="eyebrow reveal" style="display:inline-block">J &amp; C Premier Builders</div>
     <h2 class="lede reveal">Have a lot, a plan, or <em>both?</em></h2>
-    <div class="btns reveal" style="justify-content:center"><a class="btn btn-dark" href="mailto:info@jcpremierbuilders.com?subject=JC%20Premier">info@jcpremierbuilders.com</a><a class="btn btn-dark" href="tel:+13057031500">+1 305-703-1500</a></div>
-    <div class="addr reveal" style="color:#5f646c">Certified Florida Building Contractor · CBC #1266533</div>
+    <div class="btns reveal" style="justify-content:center"><a class="btn btn-dark" href="mailto:info@jcpremierbuilders.com?subject=JC%20Premier">info@jcpremierbuilders.com</a><a class="btn btn-dark" href="tel:+18138190000">+1 813-819-0000</a></div>
+    <div class="addr reveal" style="color:#5f646c">Certified Florida Building Contractor · CBC #1266533<br>5265 University Pkwy, Ste 101-412 · University Park, FL 34201</div>
   </div>
 </section>
 '''
@@ -643,7 +643,7 @@ lp = '''
     <div class="eyebrow reveal" style="display:inline-block">Register interest</div>
     <h2 class="lede reveal">Tell us what you are <em>looking for.</em></h2>
     <p class="sub reveal">A short email is enough. We will come back to you directly, and you will hear about an opportunity only when there is one.</p>
-    <div class="btns reveal" style="justify-content:center"><a class="btn btn-fill" href="''' + REG + '''">Email invest@ii.miami</a><a class="btn btn-line" href="tel:+13057031500">+1 305-703-1500</a></div>
+    <div class="btns reveal" style="justify-content:center"><a class="btn btn-fill" href="''' + REG + '''">Email invest@ii.miami</a><a class="btn btn-line" href="tel:+13059002100">+1 305-900-2100</a></div>
     <p class="sub reveal" style="font-size:12px;opacity:.7;margin-top:28px">This page describes the sponsor and its approach. It is not an offer to sell, or a solicitation of an offer to buy, any security. Offers are made only to qualified investors through the offering documents for a specific investment.</p>
   </div>
 </section>
@@ -699,7 +699,7 @@ about = '''
     <div class="eyebrow reveal" style="display:inline-block">Contact</div>
     <h2 class="lede reveal">Coral <em>Gables.</em></h2>
     <div class="btns reveal" style="justify-content:center"><a class="btn btn-dark" href="mailto:dev@ii.miami">dev@ii.miami</a><a class="btn btn-dark" href="tel:+13059002100">+1 305-900-2100</a></div>
-    <div class="addr reveal" style="color:#5f646c">550 Biltmore Way, Mezzanine Ste. 200 · Coral Gables, FL 33134</div>
+    <div class="addr reveal" style="color:#5f646c">5265 University Pkwy, Ste 101-412 · University Park, FL 34201</div>
     <div class="addr reveal" style="color:#5f646c;margin-top:10px"><a href="https://www.linkedin.com/company/iimiami" rel="noopener" style="text-decoration:none">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@iimiami" rel="noopener" style="text-decoration:none">YouTube</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/ii.miami" rel="noopener" style="text-decoration:none">Facebook</a></div>
   </div>
 </section>
